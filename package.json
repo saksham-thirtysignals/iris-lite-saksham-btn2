@@ -4,7 +4,7 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"deploy": "wrangler deploy"
+		"deploy": "node deploy.mjs"
 	},
 	"dependencies": {
 		"@irisworks/iris-lite": "file:./irisworks-iris-lite-0.1.0.tgz"
